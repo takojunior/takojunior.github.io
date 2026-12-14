@@ -1,6 +1,7 @@
 ---
 title: "A Web-Based Application for Visualizing the CMS Referral Network"
 category: conferences
+research_topic: healthcare
 url: "/publication/2015-10-01-a-web-based-application-for-visualizing-the-cms-referral-network"
 excerpt: "A web application visualizes physician referral networks from Centers for Medicare and Medicaid Services data."
 date: 2015-10-01

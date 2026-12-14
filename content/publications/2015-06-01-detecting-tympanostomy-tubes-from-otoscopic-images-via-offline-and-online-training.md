@@ -1,6 +1,7 @@
 ---
 title: "Detecting tympanostomy tubes from otoscopic images via offline and online training"
 category: manuscripts
+research_topic: machine-learning
 url: "/publication/2015-06-01-detecting-tympanostomy-tubes-from-otoscopic-images-via-offline-and-online-training"
 excerpt: "A computer vision system detects tympanostomy tubes in otoscopic images using offline and online training."
 date: 2015-06-01

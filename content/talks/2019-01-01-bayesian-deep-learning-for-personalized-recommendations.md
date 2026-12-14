@@ -1,5 +1,6 @@
 ---
 title: "Bayesian Deep Learning Based Exploration-Exploitation for Personalized Recommendations"
+slidesurl: "pdf/2019-01-01-bayesian-deep-learning-for-personalized-recommendations.pdf"
 entry_type: "Talk"
 url: /talk/2019-01-01-bayesian-deep-learning-for-personalized-recommendations/
 aliases:

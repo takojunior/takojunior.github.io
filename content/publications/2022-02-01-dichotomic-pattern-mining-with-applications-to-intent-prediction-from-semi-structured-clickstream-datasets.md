@@ -1,6 +1,7 @@
 ---
 title: "Dichotomic Pattern Mining with Applications to Intent Prediction from Semi-Structured Clickstream Datasets"
 category: conferences
+research_topic: sequential-pattern-mining
 url: "/publication/2022-02-01-dichotomic-pattern-mining-with-applications-to-intent-prediction-from-semi-structured-clickstream-datasets"
 excerpt: "The paper uses patterns that distinguish classes in clickstream sequences to predict intent."
 date: 2022-02-01

@@ -1,6 +1,7 @@
 ---
 title: "Seq2Pat: Sequence-to-Pattern Generation for Constraint-Based Sequential Pattern Mining"
 category: conferences
+research_topic: sequential-pattern-mining
 url: "/publication/2022-06-28-seq2pat-sequence-to-pattern-generation-for-constraint-based-sequential-pattern-mining"
 excerpt: "Seq2Pat is a library for finding frequent patterns in sequential data subject to user-specified constraints."
 date: 2022-06-28

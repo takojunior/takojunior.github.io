@@ -1,6 +1,7 @@
 ---
 title: "Active Learning Meets Optimized Item Selection"
 category: conferences
+research_topic: recommender-systems
 url: "/publication/2021-08-01-active-learning-meets-optimized-item-selection"
 excerpt: "The workshop paper combines active learning with optimized item selection to collect useful randomized recommendation data."
 date: 2021-08-01

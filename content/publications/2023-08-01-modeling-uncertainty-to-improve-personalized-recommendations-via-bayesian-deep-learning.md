@@ -1,6 +1,7 @@
 ---
 title: "Modeling uncertainty to improve personalized recommendations via Bayesian deep learning"
 category: manuscripts
+research_topic: recommender-systems
 url: "/publication/2023-08-01-modeling-uncertainty-to-improve-personalized-recommendations-via-bayesian-deep-learning"
 excerpt: "Bayesian deep learning quantifies prediction uncertainty and uses it to guide exploration in personalized recommendations."
 date: 2023-08-01

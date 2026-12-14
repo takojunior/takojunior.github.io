@@ -1,6 +1,7 @@
 ---
 title: "Seq2Pat: Sequence-to-pattern generation to bridge pattern mining with machine learning"
 category: manuscripts
+research_topic: sequential-pattern-mining
 url: "/publication/2023-03-30-seq2pat-sequence-to-pattern-generation-to-bridge-pattern-mining-with-machine-learning"
 excerpt: "An overview of Seq2Pat shows how to mine constrained sequential patterns and use them as features for supervised learning."
 date: 2023-03-30

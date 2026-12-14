@@ -1,5 +1,6 @@
 ---
 title: "Bridging Constraint-Based Sequential Pattern Mining and Machine Learning"
+slidesurl: "pdf/2023-02-07-bridging-constraint-based-sequential-pattern-mining-and-machine-learning.pdf"
 entry_type: "Talk"
 url: /talk/2023-02-07-bridging-constraint-based-sequential-pattern-mining-and-machine-learning/
 aliases:

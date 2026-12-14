@@ -1,0 +1,25 @@
+{{ $pages := .page.RegularPages.ByDate.Reverse }}
+{{ $topics := .page.Params.research_topics }}
+{{ $grouped := slice }}
+{{ range $topics }}
+  {{ $entries := where $pages "Params.research_topic" .key }}
+  {{ with $entries }}
+    {{ $grouped = $grouped | union . }}
+  {{ end }}
+{{ end }}
+{{ with complement $grouped $pages }}
+  {{ $topics = $topics | append (dict "key" "other" "title" "Other Publications" "entries" .) }}
+{{ end }}
+{{ range $topics }}
+  {{ $entries := .entries | default (where $pages "Params.research_topic" .key) }}
+  {{ if $entries }}
+    <div class="publication-topic" id="publication-{{ .key }}">
+      {{ if $.home }}<h3>{{ .title }}</h3>{{ else }}<h2>{{ .title }}</h2>{{ end }}
+      <ul class="entry-list{{ if $.home }} profile-home__entries{{ end }}">
+        {{ range $entries }}
+          {{ if $.home }}{{ partial "home-entry.html" . }}{{ else }}{{ partial "entry.html" . }}{{ end }}
+        {{ end }}
+      </ul>
+    </div>
+  {{ end }}
+{{ end }}

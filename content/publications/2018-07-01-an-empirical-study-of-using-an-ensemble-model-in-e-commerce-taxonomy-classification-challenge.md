@@ -1,6 +1,7 @@
 ---
 title: "An Empirical Study of Using an Ensemble Model in E-commerce Taxonomy Classification Challenge"
 category: conferences
+research_topic: recommender-systems
 url: "/publication/2018-07-01-an-empirical-study-of-using-an-ensemble-model-in-e-commerce-taxonomy-classification-challenge"
 excerpt: "An ensemble of convolutional networks predicts product taxonomy categories from catalog descriptions."
 date: 2018-07-01

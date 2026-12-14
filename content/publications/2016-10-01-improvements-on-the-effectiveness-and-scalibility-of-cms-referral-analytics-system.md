@@ -1,6 +1,7 @@
 ---
 title: "Improvements on the Effectiveness and Scalibility of CMS Referral Analytics System"
 category: conferences
+research_topic: healthcare
 url: "/publication/2016-10-01-improvements-on-the-effectiveness-and-scalibility-of-cms-referral-analytics-system"
 excerpt: "The paper reports improvements to a system for analyzing and visualizing physician referral data."
 date: 2016-10-01

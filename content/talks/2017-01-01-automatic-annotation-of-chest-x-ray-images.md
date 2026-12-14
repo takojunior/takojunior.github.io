@@ -1,6 +1,7 @@
 ---
 title: "An Approach for Automatic Annotation of Chest X-Ray Images Using Convolutional Neural Networks"
 entry_type: "Talk"
+slidesurl: "pdf/2017-01-01-automatic-annotation-of-chest-x-ray-images.pdf"
 url: /talk/2017-01-01-automatic-annotation-of-chest-x-ray-images/
 aliases:
   - /talks/2017-01-01-automatic-annotation-of-chest-x-ray-images/

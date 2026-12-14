@@ -1,6 +1,7 @@
 ---
 title: "Collaborative Filtering via Learning Characteristics of Neighborhood based on Convolutional Neural Networks"
 category: conferences
+research_topic: recommender-systems
 url: "/publication/2019-08-05-collaborative-filtering-via-learning-characteristics-of-neighborhood-based-on-convolutional-neural-networks"
 excerpt: "A convolutional collaborative filtering method models local neighborhoods to learn user–item relationships."
 date: 2019-08-05

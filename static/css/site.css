@@ -40,7 +40,7 @@ h2 { font-size: 1.45rem; }
 .site-name { color: var(--text); font-size: 1.25rem; font-weight: 700; }
 main { padding-block: clamp(2rem, 5vw, 4rem); }
 .profile-home { padding-block: 0; }
-.profile-home [id] { scroll-margin-top: 100px; }
+.profile-home [id], .publication-topic { scroll-margin-top: 100px; }
 .profile-home__intro, .profile-home__section {
   display: grid;
   grid-template-columns: minmax(12rem, 1fr) minmax(0, 2fr);
@@ -63,7 +63,7 @@ main { padding-block: clamp(2rem, 5vw, 4rem); }
 .profile-home__details li + li { margin-top: 0.6rem; }
 .profile-home__research:nth-of-type(even) { background: var(--section); }
 .profile-home__entries li { margin-bottom: 1.5rem; }
-.profile-home__entries h3 {
+.profile-home__entries h3, .profile-home__entries h4 {
   margin: 0;
   font-size: 1.08rem;
   font-weight: 600;

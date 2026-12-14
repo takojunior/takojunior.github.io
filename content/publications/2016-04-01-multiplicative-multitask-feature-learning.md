@@ -1,6 +1,7 @@
 ---
 title: "Multiplicative Multitask Feature Learning"
 category: manuscripts
+research_topic: machine-learning
 url: "/publication/2016-04-01-multiplicative-multitask-feature-learning"
 excerpt: "The paper studies a multitask feature learning framework that factorizes model parameters into shared and task-specific components."
 date: 2016-04-01

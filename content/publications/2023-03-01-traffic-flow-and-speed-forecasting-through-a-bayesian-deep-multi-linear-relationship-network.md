@@ -1,6 +1,7 @@
 ---
 title: "Traffic flow and speed forecasting through a Bayesian deep multi-linear relationship network"
 category: manuscripts
+research_topic: machine-learning
 url: "/publication/2023-03-01-traffic-flow-and-speed-forecasting-through-a-bayesian-deep-multi-linear-relationship-network"
 excerpt: "A Bayesian multitask network learns relationships between traffic flow and speed to forecast both quantities."
 date: 2023-03-01

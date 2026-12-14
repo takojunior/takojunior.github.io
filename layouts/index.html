@@ -33,11 +33,15 @@
           <div class="container profile-home__section">
             <h2 id="{{ $section }}">{{ .Title }}</h2>
             <div>
-              <ul class="entry-list profile-home__entries">
-                {{ range .RegularPages.ByDate.Reverse }}
-                  {{ partial "home-entry.html" . }}
-                {{ end }}
-              </ul>
+              {{ if eq .Section "publications" }}
+                {{ partial "publication-groups.html" (dict "page" . "home" true) }}
+              {{ else }}
+                <ul class="entry-list profile-home__entries">
+                  {{ range .RegularPages.ByDate.Reverse }}
+                    {{ partial "home-entry.html" . }}
+                  {{ end }}
+                </ul>
+              {{ end }}
               <a class="section-link" href="{{ .RelPermalink }}">Browse {{ lower .Title }}</a>
             </div>
           </div>

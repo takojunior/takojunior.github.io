@@ -1,6 +1,7 @@
 ---
 title: "Optimized Item Selection to Boost Exploration for Recommender Systems"
 category: conferences
+research_topic: recommender-systems
 url: "/publication/2021-07-05-optimized-item-selection-to-boost-exploration-for-recommender-systems"
 excerpt: "The paper formulates item selection as an optimization problem to support exploration in recommender systems."
 date: 2021-07-05

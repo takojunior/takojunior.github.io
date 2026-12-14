@@ -1,6 +1,7 @@
 ---
 title: "Bi-convex Optimization to Learn Classifiers from Multiple Biomedical Annotations"
 category: manuscripts
+research_topic: machine-learning
 url: "/publication/2017-05-01-bi-convex-optimization-to-learn-classifiers-from-multiple-biomedical-annotations"
 excerpt: "Bi-convex formulations jointly train classifiers and estimate annotator reliability when biomedical labels disagree."
 date: 2017-05-01

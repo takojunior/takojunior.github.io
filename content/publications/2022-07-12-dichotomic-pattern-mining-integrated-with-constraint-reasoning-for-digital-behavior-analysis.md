@@ -1,6 +1,7 @@
 ---
 title: "Dichotomic Pattern Mining Integrated With Constraint Reasoning for Digital Behavior Analysis"
 category: manuscripts
+research_topic: sequential-pattern-mining
 url: "/publication/2022-07-12-dichotomic-pattern-mining-integrated-with-constraint-reasoning-for-digital-behavior-analysis"
 excerpt: "A constraint-based framework mines patterns that distinguish outcomes in digital behavior sequences."
 date: 2022-07-12

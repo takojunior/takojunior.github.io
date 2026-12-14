@@ -1,6 +1,7 @@
 ---
 title: "Integrating optimized item selection with active learning for continuous exploration in recommender systems"
 category: manuscripts
+research_topic: recommender-systems
 url: "/publication/2024-04-05-integrating-optimized-item-selection-with-active-learning-for-continuous-exploration-in-recommender-systems"
 excerpt: "The paper combines constrained item selection and active learning to support continuous exploration in recommender systems."
 date: 2024-04-05

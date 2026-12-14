@@ -1,6 +1,7 @@
 ---
 title: "On Multiplicative Multitask Feature Learning"
 category: conferences
+research_topic: machine-learning
 url: "/publication/2014-12-01-on-multiplicative-multitask-feature-learning"
 excerpt: "A multiplicative parameterization connects shared feature learning and joint regularization across multiple tasks."
 date: 2014-12-01
